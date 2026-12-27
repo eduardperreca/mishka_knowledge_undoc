@@ -1,0 +1,8 @@
+/_build/
+/deps/
+/doc/
+/Mnesia*/
+/.mnesia/
+erl_crash.dump
+mishka_knowledge_undoc-*.tar
+.DS_Store
